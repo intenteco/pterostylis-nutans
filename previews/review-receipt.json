@@ -1,0 +1,123 @@
+{
+  "projection": {
+    "active_harmonic_order": 12,
+    "bounds_max": [
+      0.06266999989748001,
+      0.2716600000858307,
+      0.09332875162363052
+    ],
+    "bounds_min": [
+      -0.06266999989748001,
+      -0.07044000178575516,
+      -0.06266999989748001
+    ],
+    "camera_aspect": 1.0,
+    "camera_distance": 0.5592576861381531,
+    "camera_fit_margin": 1.0800000429153442,
+    "camera_target": [
+      0.0,
+      0.10061000287532806,
+      0.015329375863075256
+    ],
+    "colors": "canonical-SurfaceReading",
+    "field_representation": "QuantizedMesh",
+    "holo_segment_count": 16,
+    "lighting": {
+      "ambient_intensity": 0.44999998807907104,
+      "clear_color": [
+        0.3400000035762787,
+        0.3400000035762787,
+        0.3400000035762787,
+        1.0
+      ],
+      "direct_intensity": 1.7999999523162842,
+      "environment_additive_fallback_rgb": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sun_direction": [
+        0.40824830532073975,
+        0.8164966106414795,
+        0.40824830532073975
+      ]
+    },
+    "materials": "canonical-MAT1",
+    "normals": "authored",
+    "requested_camera_distance": 0.5592576861381531,
+    "screen_space_ao_available": true,
+    "screen_space_ao_radius_m": 0.05000000074505806,
+    "screen_space_ao_samples": 12,
+    "screen_space_ao_strength": 0.75,
+    "shadows_available": true,
+    "tangents": "absent-renderer-derived",
+    "texture_coordinates": "absent",
+    "triangle_count": 11540,
+    "vertex_count": 5844,
+    "vertical_tan_half_fov": 0.4142135679721832
+  },
+  "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
+  "schema": "synth.native-10d-preview/v1",
+  "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
+  "source": {
+    "bytes": 180032,
+    "path": "\\\\?\\C:\\github\\eco-intent\\pterostylis-nutans\\dist\\pterostylis-nutans.10d",
+    "sha256": "757b8ba83940005e52cd00842d5ccd4ebbfdd3eb37c22c4d05c39f9e58fb6496"
+  },
+  "textures": {
+    "status": "no HMC supplied; renderer fallback textures may be used"
+  },
+  "views": [
+    {
+      "bytes": 154055,
+      "camera_distance_applied": 0.5592576861381531,
+      "camera_distance_requested": 0.5592576861381531,
+      "camera_pitch": 0.2800000011920929,
+      "camera_target": [
+        0.0,
+        0.10061000287532806,
+        0.015329375863075256
+      ],
+      "camera_yaw": 0.7200000286102295,
+      "file": "three-quarter-view-assumed.png",
+      "height": 2048,
+      "sha256": "4c0d8160785a0c9b98e5e7d6c3bcb4bb5dd54d6e530fbda3e374271a3ae1ef80",
+      "width": 2048
+    },
+    {
+      "bytes": 187671,
+      "camera_distance_applied": 0.5592576861381531,
+      "camera_distance_requested": 0.5592576861381531,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.10061000287532806,
+        0.015329375863075256
+      ],
+      "camera_yaw": 1.5707963705062866,
+      "file": "side-view-assumed.png",
+      "height": 2048,
+      "sha256": "5e9eccfa15b89d57bc17f7938f12d8c4d18ad6c0b51da1475de0df1841825b96",
+      "width": 2048
+    },
+    {
+      "bytes": 139950,
+      "camera_distance_applied": 0.5592576861381531,
+      "camera_distance_requested": 0.5592576861381531,
+      "camera_pitch": 0.11999999731779099,
+      "camera_target": [
+        0.0,
+        0.10061000287532806,
+        0.015329375863075256
+      ],
+      "camera_yaw": 0.0,
+      "file": "front-view-assumed.png",
+      "height": 2048,
+      "sha256": "444fdb6522d0e5643fb7770d6eb562aaa68828dfa4b881d64bcb2e9025b1b547",
+      "width": 2048
+    }
+  ],
+  "work_packet": "TW-27",
+  "slug": "pterostylis-nutans",
+  "inspected_by_generator": false
+}
